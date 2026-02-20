@@ -1,4 +1,4 @@
-# 💫 About Me:
+# About Me:
 🔭 I’m currently working on<br><br>Building projects using MERN Stack (MongoDB, Express, React, Node.js)<br><br>Improving backend logic & REST APIs<br><br>Writing cleaner, scalable code and maintaining GitHub consistency<br><br>👯 I’m looking to collaborate on<br><br>Web development & MERN stack projects<br><br>Beginner to intermediate open-source contributions<br><br>DevOps-friendly projects (CI/CD, automation basics)<br><br>🤝 I’m looking for help with<br><br>DevOps tools (Docker, GitHub Actions, CI/CD pipelines)<br><br>System design & backend optimization<br><br>Best practices in large-scale web applications<br><br>🌱 I’m currently learning<br><br>JavaScript (Advanced), React & Node.js<br><br>DevOps basics: Docker, Linux, CI/CD<br><br>Cloud fundamentals & backend deployment<br><br>💬 Ask me about<br><br>JavaScript & Web Development<br><br>MERN Stack basics<br><br>Git, GitHub & project structuring<br><br>⚡ Fun fact<br><br>I’m a CSE student who enjoys building things on the web and breaking them to learn more 😄⚙️
 
 
